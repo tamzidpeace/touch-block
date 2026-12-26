@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Touch Block for Android</title>
+  <meta name="description" content="Touch Block collects zero personal data, runs 100% offline, and uses Android overlay permissions strictly for blocking accidental screen touches." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tamzidpeace.github.io/touch-block/privacy.html" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      background: #f6f2fb;
+      color: #1d192b;
+      font-family: 'Nunito', -apple-system, sans-serif;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid rgba(103, 80, 164, 0.16);
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 18px 40px -24px rgba(103, 80, 164, 0.25);
+    }
+    h1, h2 { font-family: 'Fredoka', sans-serif; color: #1d192b; }
+    h1 { margin-top: 0; font-size: 2.1rem; }
+    h2 { margin-top: 28px; font-size: 1.25rem; color: #4f378b; }
+    p, li { color: #47415c; }
+    a { color: #6750a4; font-weight: 700; }
+    .back { display: inline-block; margin-bottom: 18px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./">← Back to Touch Block</a>
+    <article class="card">
+      <h1>Touch Block — Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> September 16, 2026 · <strong>Developer:</strong> Arafat Kamal</p>
+
+      <h2>1. Zero Data Collection</h2>
+      <p>Touch Block does <strong>not</strong> collect, store, transmit, sell, or share any personal data, analytics, crash logs, or screen contents. The app operates 100% locally on your Android device and does not connect to any remote servers.</p>
+
+      <h2>2. Local Preferences Only</h2>
+      <p>Your overlay customization preferences (floating button size, opacity, and double/triple-tap unlock mode) are stored strictly on-device in Android local storage and never leave your phone.</p>
+
+      <h2>3. Permissions Explained</h2>
+      <ul>
+        <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to draw the draggable floating lock bubble and the transparent touch-blocking layer above other apps when locked. Touch Block never reads, records, or captures screen content.</li>
+        <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps the floating bubble active during video calls.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays an ongoing notification while the service is active so you can stop it at any time.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Provides optional tactile feedback when locking or unlocking.</li>
+      </ul>
+
+      <h2>4. Open Source &amp; Contact</h2>
+      <p>Touch Block is open source under the MIT License. You can audit the full source code at <a href="https://github.com/tamzidpeace/touch-block" target="_blank" rel="noopener noreferrer">github.com/tamzidpeace/touch-block</a> or open an issue for privacy questions.</p>
+    </article>
+  </main>
+</body>
+</html>
